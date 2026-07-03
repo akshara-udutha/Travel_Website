@@ -1,5 +1,5 @@
 ---
-                                            # TRAVEL WEBSITE
+# TRAVEL WEBSITE
 ---
 ## 🌍 Explore Travels Website ##
 
