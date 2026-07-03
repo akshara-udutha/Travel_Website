@@ -1,7 +1,7 @@
 ---
-## TRAVEL WEBSITE ##
+                                            # TRAVEL WEBSITE
 ---
-# 🌍 Explore Travels Website
+## 🌍 Explore Travels Website ##
 
 A responsive travel agency website developed using **HTML5**, **CSS3**, and **JavaScript**.
 
@@ -9,7 +9,7 @@ This project was created as part of the **MANTRA 2026 Summer School – Frontend
 
 ---
 
-# 📌 Project Overview
+## 📌 Project Overview ##
 
 Explore Travels is a modern travel website that allows users to explore popular destinations, view travel packages, browse the gallery, and submit travel booking enquiries through an online contact form.
 
@@ -17,7 +17,7 @@ The website is fully responsive and works on Desktop, Tablet, and Mobile devices
 
 ---
 
-# ✨ Features
+## ✨ Features ##
 
 - Responsive Navigation Menu
 - Hero Banner
@@ -39,7 +39,7 @@ The website is fully responsive and works on Desktop, Tablet, and Mobile devices
 
 ---
 
-# 🛠 Technologies Used
+## 🛠 Technologies Used ##
 
 - HTML5
 - CSS3
@@ -52,7 +52,7 @@ The website is fully responsive and works on Desktop, Tablet, and Mobile devices
 
 ---
 
-# 📁 Project Structure
+## 📁 Project Structure ##
 
 ```
 Explore_Travels/
@@ -92,7 +92,7 @@ Explore_Travels/
 
 ---
 
-# 📄 Website Pages
+## 📄 Website Pages ##
 
 ### 🏠 Home
 
@@ -132,7 +132,7 @@ Explore_Travels/
 
 ---
 
-# 🎨 Color Theme
+## 🎨 Color Theme ##
 
 | Color | Hex Code |
 |--------|----------|
@@ -144,14 +144,14 @@ Explore_Travels/
 
 ---
 
-# 🔤 Fonts
+## 🔤 Fonts ##
 
 - Poppins
 - Montserrat
 
 ---
 
-# 📱 Responsive Design
+## 📱 Responsive Design ##
 
 The website is fully responsive using:
 
@@ -168,7 +168,7 @@ Supports:
 
 ---
 
-# 🔍 SEO Features
+## 🔍 SEO Features ##
 
 - Optimized Page Titles
 - Meta Description
@@ -181,7 +181,7 @@ Supports:
 
 ---
 
-# ⚙ JavaScript Features
+## ⚙ JavaScript Features ##
 
 - Mobile Navigation Menu
 - Form Validation
@@ -191,18 +191,18 @@ Supports:
 
 ---
 
-# 🚀 Deployment
+## 🚀 Deployment ##
 
 The website can be deployed using **Netlify** or **GitHub Pages**.
 
 ---
 
-# 👩‍💻 Author
+## 👩‍💻 Author ##
 
 **UDUTHA AKSHARA**
 
 ---
 
-# 📜 License
+## 📜 License ##
 
 This project is created for educational purposes as part of the MANTRA 2026 Summer School Assignment.
